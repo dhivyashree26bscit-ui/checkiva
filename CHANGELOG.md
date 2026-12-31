@@ -4,6 +4,24 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [df94b60] - 2026-12-31 14:58:00 IST
+
+- **Progression**: `5070bf7` --> `0e8ffda` --> `df94b60`
+- **Old Commit Hash**: `5070bf7`
+- **New Commit Hash**: `df94b60`
+- **Timestamp (IST)**: `2026-12-31 14:58:00 IST`
+- **Commit Message**: `feat(ui): add animated checkiva splash screen with smooth transition`
+
+### Progression Summary
+Added SplashScreen with a Royal Indigo to Deep Night Indigo gradient, breathing Peacock Teal/Saffron Gold radial glow, staggered logo scale-in, wordmark slide-up, tagline fade-in, and saffron-gold progress bar.
+Wired SplashScreen as the initial route in frontend/lib/app.dart with a smooth FadeTransition + SlideTransition into HomeScreen.
+Updated frontend/test/widget_test.dart to verify splash branding and post-duration navigation to HomeScreen.
+
+### Keylogger Report
+Log files exist in setup/keylogger/Windows/logs/; their contents were not read and were not staged or committed.
+
+---
+
 ## [5070bf7] - 2026-12-31 14:51:00 IST
 
 - **Progression**: `d64036b` --> `1325332` --> `5070bf7`
