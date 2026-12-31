@@ -4,6 +4,24 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [2e1d83c] - 2026-12-31 15:00:00 IST
+
+- **Progression**: `df94b60` --> `7a6ab2d` --> `2e1d83c`
+- **Old Commit Hash**: `df94b60`
+- **New Commit Hash**: `2e1d83c`
+- **Timestamp (IST)**: `2026-12-31 15:00:00 IST`
+- **Commit Message**: `feat(ui): add modern welcome page with intro and auth CTAs`
+
+### Progression Summary
+Added WelcomeScreen with Checkiva branding, a Royal Indigo to Peacock Teal hero introduction card, and three feature highlights (Accurate Verification, Offline-First SQLite, High-Speed C++ API).
+Added Get Started, Login, and Create Account buttons with responsive layout and placeholder auth bottom sheets until authentication is implemented.
+Updated SplashScreen to navigate smoothly into WelcomeScreen and updated widget_test.dart to cover the Splash -> Welcome -> Home flow.
+
+### Keylogger Report
+Log files exist in setup/keylogger/Windows/logs/; their contents were not read and were not staged or committed.
+
+---
+
 ## [df94b60] - 2026-12-31 14:58:00 IST
 
 - **Progression**: `5070bf7` --> `0e8ffda` --> `df94b60`
