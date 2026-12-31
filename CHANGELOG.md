@@ -4,6 +4,25 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [5070bf7] - 2026-12-31 14:51:00 IST
+
+- **Progression**: `d64036b` --> `1325332` --> `5070bf7`
+- **Old Commit Hash**: `d64036b`
+- **New Commit Hash**: `5070bf7`
+- **Timestamp (IST)**: `2026-12-31 14:51:00 IST`
+- **Commit Message**: `feat(brand): add checkiva logo, indian-inspired palette, typography, and app branding`
+
+### Progression Summary
+Added the unique Checkiva logo in SVG (assets/icons/checkiva_logo.svg), generated app icon JPG (assets/icons/checkiva_logo.jpg), and reusable Flutter vector widgets (CheckivaLogo and CheckivaBrandHeader).
+Defined a professional Indian-inspired color palette in app_colors.dart (Peacock Teal, Saffron Gold, Royal Indigo, Warm Ivory, Sandstone, Deep Night Indigo, Tulsi Green, Kumkum Crimson, Haldi Amber, Lotus Blue).
+Added a cohesive Material 3 typography scale in app_typography.dart and wired both light and dark themes in app_theme.dart.
+Applied consistent branding across home_screen.dart, updated widget_test.dart, and documented guidelines in assets/BRANDING.md.
+
+### Keylogger Report
+Log files exist in setup/keylogger/Windows/logs/; their contents were not read and were not staged or committed.
+
+---
+
 ## [d64036b] - 2026-12-31 14:37:00 IST
 
 - **Progression**: `5488037` --> `bc671f6` --> `d64036b`
