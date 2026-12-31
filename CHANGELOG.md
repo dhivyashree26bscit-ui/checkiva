@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [d64036b] - 2026-12-31 14:37:00 IST
+
+- **Progression**: `5488037` --> `bc671f6` --> `d64036b`
+- **Old Commit Hash**: `5488037`
+- **New Commit Hash**: `d64036b`
+- **Timestamp (IST)**: `2026-12-31 14:37:00 IST`
+- **Commit Message**: `feat(setup): scaffold checkiva flutter frontend, c++ backend, database, and assets`
+
+### Progression Summary
+Created the Checkiva project layout with frontend/, backend/, database/, assets/images/, assets/icons/, and root/backend Makefiles plus CMakeLists.txt and vcpkg.json.
+Configured Flutter frontend dependencies for REST API (http), JSON (json_annotation, json_serializable, build_runner), SQLite (sqflite, sqflite_common_ffi, path), and state (provider).
+Built the C++17 backend with REST routes (/api/health, /api/items, /api/items/:id), SQLite/JSON adapters (USE_SQLITE3, USE_NLOHMANN_JSON, USE_HTTPLIB), and zero-dependency fallback verification.
+Compiled cleanly with MSYS2 g++ 16.2.0 (-std=c++17 -Wall -Wextra -Wpedantic); all 7 backend tests and --self-test passed.
+
+### Keylogger Report
+Log files exist in setup/keylogger/Windows/logs/; their contents were not read and were not staged or committed.
+Ignored backend/build/ binaries in .gitignore so compiled executables are not pushed to GitHub.
+
+---
+
 ## [5488037] - 2026-12-31 12:55:00 IST
 
 - **Progression**: `a95a8d8` --> `5488037`
