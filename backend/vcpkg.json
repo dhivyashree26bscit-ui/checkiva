@@ -1,0 +1,10 @@
+{
+  "name": "checkiva-backend",
+  "version": "1.0.0",
+  "description": "C++17 REST API and SQLite backend for Checkiva",
+  "dependencies": [
+    "sqlite3",
+    "nlohmann-json",
+    "cpp-httplib"
+  ]
+}
