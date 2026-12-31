@@ -2,7 +2,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import '../theme/app_colors.dart';
 import '../widgets/checkiva_logo.dart';
-import 'home_screen.dart';
+import 'welcome_screen.dart';
 
 /// Branded animated splash screen for Checkiva.
 /// Features a breathing radial glow, staggered logo/wordmark entrance,
@@ -97,15 +97,15 @@ class _SplashScreenState extends State<SplashScreen>
 
     _entranceController.forward();
 
-    _navTimer = Timer(widget.duration, _navigateToHome);
+    _navTimer = Timer(widget.duration, _navigateToWelcome);
   }
 
-  void _navigateToHome() {
+  void _navigateToWelcome() {
     if (!mounted) return;
     Navigator.of(context).pushReplacement(
       PageRouteBuilder<void>(
         transitionDuration: const Duration(milliseconds: 550),
-        pageBuilder: (_, __, ___) => const HomeScreen(),
+        pageBuilder: (_, __, ___) => const WelcomeScreen(),
         transitionsBuilder: (_, animation, __, child) {
           final curved = CurvedAnimation(
             parent: animation,
