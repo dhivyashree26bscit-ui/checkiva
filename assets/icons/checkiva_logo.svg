@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Checkiva Logo">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#0F111A"/>
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded squircle app icon base -->
+  <rect x="12" y="12" width="232" height="232" rx="56" fill="url(#bgGrad)"/>
+
+  <!-- Subtle lotus petal cradle -->
+  <path d="M128 188 C100 188 76 168 68 142 C88 148 108 160 128 180 C148 160 168 148 188 142 C180 168 156 188 128 188 Z"
+        fill="url(#tealGrad)" opacity="0.35"/>
+
+  <!-- Geometric outer petal arc -->
+  <path d="M128 52 C92 70 72 104 72 140 C72 174 96 198 128 206 C160 198 184 174 184 140 C184 104 164 70 128 52 Z"
+        fill="none" stroke="url(#tealGrad)" stroke-width="10" stroke-linejoin="round" opacity="0.9"/>
+
+  <!-- Signature Checkiva checkmark -->
+  <path d="M88 134 L116 162 L176 94"
+        fill="none" stroke="url(#goldGrad)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Bindi-inspired precision accent dot -->
+  <circle cx="128" cy="84" r="7" fill="#F59E0B"/>
+</svg>
